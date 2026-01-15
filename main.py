@@ -1,5 +1,5 @@
 import pandas as pd
-file_path = r'C:\Users\mary\Desktop\melb_data.csv'
+file_path = r'melb_data.csv'
 data = pd.read_csv(file_path)
 # print(data.describe(include='all'))
 data = data.dropna(axis=0)
